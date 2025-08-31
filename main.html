@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Steel Parts | Tecnología en Línea</title>
+  <style>
+    
+    img {
+        max-width: 300px;
+        height: auto;
+        display: block;
+        margin: 20px auto;
+        border-radius: 8px;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header, footer {
+      background-color: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 0;
+      margin: 0;
+      background-color: #222;
+    }
+    nav ul li {
+      display: inline;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      padding: 10px;
+      display: block;
+    }
+    nav ul li a:hover {
+      background-color: #444;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #111;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+
+  <header>
+    <h1>Black Steel Parts</h1>
+    <p>Tú Estilo, tú solución</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="https://bspstore.com.co/" target="_blank">Sitio Oficial</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="blog">
+      <article>
+        <h2>Innovación en distribución tecnológica</h2>
+        <p>En Black Steel Parts ofrecemos soluciones integradas para empresas que buscan eficiencia, calidad y soporte técnico especializado.</p>
+        <img src="logo.jpg" alt="Imagen de productos tecnológicos distribuidos por Black Steel Parts">
+      </article>
+    </section>
+
+    <section id="contacto">
+      <h2>Formulario de Contacto</h2>
+      <form>
+        <fieldset>
+          <legend>Datos del cliente</legend>
+
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="50">
+
+          <label for="apellidos">Apellidos:</label>
+          <input type="text" id="apellidos" name="apellidos" required>
+
+          <label for="telefono">Teléfono (solo números):</label>
+          <input type="tel" id="telefono" name="telefono" pattern="\d{10}" title="Ingrese 10 dígitos" required>
+
+          <label for="direccion">Dirección:</label>
+          <input type="text" id="direccion" name="direccion" required>
+
+          <label for="gustos">Intereses tecnológicos:</label>
+          <textarea id="gustos" name="gustos" rows="3"></textarea>
+
+          <label for="genero">Género:</label>
+          <select id="genero" name="genero" required>
+            <option value="">Seleccione</option>
+            <option value="masculino">Masculino</option>
+            <option value="femenino">Femenino</option>
+            <option value="otro">Otro</option>
+          </select>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <h3>Datos simulados del formulario</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Apellidos</th>
+            <th>Teléfono</th>
+            <th>Dirección</th>
+            <th>Intereses</th>
+            <th>Género</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Camila</td>
+            <td>Rodríguez</td>
+            <td>3104567890</td>
+            <td>Carrera 45 #12</td>
+            <td>Hardware, IoT</td>
+            <td>Femenino</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="6">Total registros: 1</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Black Steel Parts | <a href="#top">Volver arriba</a></p>
+  </footer>
+
+</body>
+</html>
